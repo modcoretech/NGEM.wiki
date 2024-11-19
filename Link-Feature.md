@@ -30,7 +30,7 @@ The NG Extension Manager blocks certain protocols to prevent users from accessin
 - `irc:`  
 - `ircs:`
 
-This restriction is in place to safeguard your browser and personal information.
+This restriction is in place to safeguard your browser and personal information. We do not check websites, but if the link does not contain https://, we will warn you about that too.
 
 ---
 
