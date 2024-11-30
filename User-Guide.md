@@ -12,7 +12,7 @@ When you open the NG Extension Manager, all installed extensions will automatica
 
 ## Extension Display
 
-Each extension will show its logo and name for easy identification. 😎
+Each extension will show its logo for easy identification. 😎
 
 ## Search and Filter Options
 
@@ -20,6 +20,7 @@ You can utilize the search bar and filter options to find specific extensions, t
 
 - Searching by name or keyword.
 - Filtering extensions by type (e.g., Extensions, Themes, Apps).
+- Filtering extensions by status (e.g., All Statuses, Enabled, Disabled).
 
 ## Icon and Button Guidelines
 
